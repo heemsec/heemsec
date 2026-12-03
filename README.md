@@ -45,6 +45,12 @@ Building hands-on cybersecurity skills in a home lab: studying for Security+, ru
 
 ![Security+](https://img.shields.io/badge/Security%2B-Studying-orange?style=flat-square) ![Next](https://img.shields.io/badge/Next-eJPT-blue?style=flat-square) ![Then](https://img.shields.io/badge/Then-PNPT-blue?style=flat-square) ![Goal](https://img.shields.io/badge/Goal-OSCP-blue?style=flat-square)
 
+### Google (via Coursera)
+
+| Credential | Status |
+|---|---|
+| Google Cybersecurity Professional Certificate (v2) | ![Earned](https://img.shields.io/badge/-Earned-brightgreen?style=flat-square) |
+
 ### Cisco Networking Academy
 
 | Credential | Status |
