@@ -22,8 +22,8 @@ Building hands-on cybersecurity skills in a home lab: studying for Security+, ru
 | [android-hardening-and-tooling](https://github.com/heemsec/android-hardening-and-tooling) | No-root hardening guide for a stock Android phone |
 | [guardian](https://github.com/heemsec/guardian) | Home DNS blocklist feeding AdGuard Home, with heartbeat and stats |
 | [labdeck-app](https://github.com/heemsec/labdeck-app) | Private, LAN-only homelab dashboard for Android |
-| [homelab-notebook](https://github.com/heemsec/homelab-notebook) | Browser notebook for lab hosts, IPs and services |
-| [homelab-power](https://github.com/heemsec/homelab-power) | Power and runtime calculator for lab gear |
+| [homelab-notebook](https://github.com/heemsec/homelab-notebook) | Browser and Android notebook for lab hosts, IPs, and services ([Google Play](https://play.google.com/store/apps/details?id=io.github.heemsec.homelabnotebook)) |
+| [homelab-power](https://github.com/heemsec/homelab-power) | Power and runtime calculator for lab gear ([Google Play](https://play.google.com/store/apps/details?id=io.github.heemsec.homelabpower)) |
 
 ## Learning in public
 
